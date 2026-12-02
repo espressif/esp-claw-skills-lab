@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "wifi",
+  "display_name": "Wi-Fi",
+  "entry": "scripts/main.lua",
+  "icon": "assets/icon.jpg",
+  "args": {},
+  "order": 10,
+  "visible": true,
+  "catalog": {
+    "description": "Scan nearby networks, connect with a password, and toggle or inspect the on-board Wi-Fi state, all from the device display.",
+    "author": "ESP-Claw contributor",
+    "category": ["utility", "network"],
+    "tags": ["wifi", "scan", "connect", "ssid", "status"],
+    "peripherals": ["display"],
+    "description_i18n": {
+      "zh-cn": "在设备屏幕上扫描附近 Wi-Fi、输入密码连接，并开关或查看板载 Wi-Fi 状态。"
+    }
+  }
+}

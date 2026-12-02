@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "voice",
+  "entry": "scripts/voice.lua",
+  "display_name": "Voice",
+  "icon": "assets/icon.jpg",
+  "args": {},
+  "order": 20,
+  "visible": true,
+  "catalog": {
+    "description": "On-device voice loop control surface: hold TALK (or BOOT) to speak, tap again while speaking to stop playback, and watch the listening / thinking / speaking state reported by the voice_chat capability.",
+    "author": "ESP-Claw contributor",
+    "category": ["ai", "utility"],
+    "tags": ["voice", "asr", "tts", "chat", "talk"],
+    "peripherals": ["display", "microphone", "speaker"],
+    "description_i18n": {
+      "zh-cn": "设备端语音对话控制面板：按住 TALK（或 BOOT）说话，播放时点击可打断，并显示语音能力的聆听、思考、播报状态。"
+    }
+  }
+}
