@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "cloud_catch",
+  "display_name": "接方块",
+  "entry": "scripts/main.lua",
+  "icon": "assets/icon.jpg",
+  "args": {},
+  "order": 21,
+  "visible": true,
+  "catalog": {
+    "description": "Tap the moving block on the device display to score. Pause and exit from the corner buttons; every hit beeps through the on-board speaker.",
+    "author": "ESP-Claw contributor",
+    "category": ["game"],
+    "tags": ["catch", "block", "arcade", "touch", "reflex"],
+    "peripherals": ["display"],
+    "description_i18n": {
+      "zh-cn": "点击屏幕上移动的方块得分；右下角暂停、左下角退出，命中时播放提示音。"
+    }
+  }
+}

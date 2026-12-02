@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "cloud_whack",
+  "display_name": "打地鼠",
+  "entry": "scripts/main.lua",
+  "icon": "assets/icon.jpg",
+  "args": {},
+  "order": 20,
+  "visible": true,
+  "catalog": {
+    "description": "Whack the mole on the device display: tap the raised mole before it moves and score as many hits as possible in a 45-second round. Pause and exit from the corner buttons.",
+    "author": "ESP-Claw contributor",
+    "category": ["game"],
+    "tags": ["mole", "whack", "timer", "touch", "arcade"],
+    "peripherals": ["display"],
+    "description_i18n": {
+      "zh-cn": "45 秒内点击冒出的地鼠得分，地鼠会定时换位；右下角暂停、左下角退出。"
+    }
+  }
+}
